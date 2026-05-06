@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color accent_blue
+color black
+color card_background
+color primary_green
+color primary_green_dark
+color primary_green_light
+color white
+drawable circle_avatar
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable logo
+drawable spinner_background
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.BarakaPlaza
+style Theme.BarakaPlaza.Splash
+xml backup_rules
+xml data_extraction_rules

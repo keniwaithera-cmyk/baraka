@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#1976D2</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#F5F5F5</color>
+    <color name="primary_green">#388E3C</color>
+    <color name="primary_green_dark">#1B5E20</color>
+    <color name="primary_green_light">#43A047</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Baraka Plaza</string>
+    <style name="Theme.BarakaPlaza" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#388E3C</item>
+        <item name="colorPrimaryDark">#1B5E20</item>
+        <item name="colorAccent">#1976D2</item>
+        <item name="android:statusBarColor">#388E3C</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+    <style name="Theme.BarakaPlaza.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#388E3C</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.BarakaPlaza</item>
+    </style>
+</resources>
